@@ -1,0 +1,18 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables><variable id="-Q6]HB/YWowaDLF%@Lf$">mySprite</variable><variable type="KIND_SpriteKind" id="92mm!#d^|OXK{fM]ypl6">Player</variable><variable type="KIND_SpriteKind" id="407q.BP@UvS5v6}WKJ7F">Projectile</variable><variable type="KIND_SpriteKind" id="U_$Va!z|UUKn{S4TX(%t">Food</variable><variable type="KIND_SpriteKind" id="(;un+5))#6nJk=O$;[W1">Enemy</variable></variables><block type="forever" id="_,OFp@+c0.K*WAWoQ/Ko" x="0" y="0"><statement name="HANDLER"><block type="music_playable_play" id="f)srKfu[^|^b)|I)#ruE"><field name="playbackMode">music.PlaybackMode.UntilDone</field><value name="toPlay"><shadow type="music_string_playable" id="KgQ5%^*T%JZpLd$myfcR"><value name="melody"><shadow type="melody_editor" id="ej`=ik}iQ6(_01yxJ4|0"><field name="melody">"C5 B E F B A D E "</field></shadow></value><value name="tempo"><shadow type="math_number_minmax" id="$;ayVF2Ry12RFR+t^r(V"><mutation min="40" max="500" label="Tempo" precision="0"></mutation><field name="SLIDER">120</field></shadow></value></shadow></value></block></statement></block><block type="pxt-on-start" id="c#aSkO6M/BZVpA@`-Mbu" x="-78" y="186"><statement name="HANDLER"><block type="variables_set" id="-_Tk3!rQ,E84mkzkSLZ:"><field name="VAR" id="-Q6]HB/YWowaDLF%@Lf$">mySprite</field><value name="VALUE"><shadow type="math_number" id="~Qs;g[iAh}v9jlrneFVt"><field name="NUM">0</field></shadow><block type="spritescreate" id="8c(nQ8z%kR97uqeQV.7e"><value name="img"><shadow type="screen_image_picker" id="T#tUt*rQi;d8eH]y7W]R"><field name="img">img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+`</field><data>{"commentRefs":[],"fieldData":{"img":null}}</data></shadow></value><value name="kind"><shadow type="spritekind" id="V*2ct,sO:0fBoWdHXLO,"><field name="MEMBER">Player</field></shadow></value></block></value></block></statement></block></xml>
